@@ -3063,698 +3063,699 @@ this.presence = (cur === total) ? "visible" : "invisible"
       <subform name="Terms" layout="tb" w="179.95mm">
          <bind match="none"/>
          <breakBefore targetType="pageArea" target="mstTerms" startNew="1"/>
-         <draw name="Title" w="179.95mm" minH="3.3mm">
+         <draw name="Title" w="179.95mm" minH="3mm">
             <ui>
                <textEdit/>
             </ui>
             <value>
-               <text xliff:rid="9C852192-1079-4695-BE13-E686B2453A5D">GENERAL CONDITIONS</text>
+               <text xliff:rid="DCCB39A1-0445-42C0-B1D2-B48B523026BA">GENERAL CONDITIONS</text>
             </value>
-            <font typeface="DokChampa" size="7pt"/>
+            <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
             <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-            <para lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+            <para spaceAbove="0pt" spaceBelow="0pt"/>
          </draw>
-         <draw name="Subtitle" w="179.95mm" minH="3.3mm">
+         <draw name="Subtitle" w="179.95mm" minH="3mm">
             <ui>
                <textEdit/>
             </ui>
             <value>
-               <text xliff:rid="C39422CD-7F94-4647-AA66-39EC77B7F737">คำแปลเงื่อนไขทั่วไป</text>
+               <text xliff:rid="82B22251-EDCD-4A57-86EA-E1F84271DF72">คำแปลเงื่อนไขทั่วไป</text>
             </value>
-            <font typeface="DokChampa" size="7pt"/>
+            <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
             <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-            <para lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="9.4pt"/>
+            <para spaceAbove="0pt" spaceBelow="0pt"/>
+         </draw>
+         <draw name="Blank" w="179.95mm" minH="3mm">
+            <ui>
+               <textEdit/>
+            </ui>
+            <value>
+               <text xliff:rid="E0147541-7E44-46AA-A02E-CC4FF6DDBD21"> </text>
+            </value>
+            <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
+            <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
+            <para spaceAbove="0pt" spaceBelow="0pt"/>
          </draw>
          <subform name="Clause" layout="lr-tb" w="179.95mm">
             <bind match="none"/>
-            <draw name="No" w="5.00mm" minH="3.3mm">
+            <draw name="No" w="5.00mm" minH="3mm">
                <ui>
                   <textEdit/>
                </ui>
                <value>
-                  <text xliff:rid="024535A7-3BA5-47D5-8E4C-707F8B2CDFE2">1.</text>
+                  <text xliff:rid="2A900923-C4E0-483B-83A3-3E7563AED014">1.</text>
                </value>
-               <font typeface="DokChampa" size="7pt"/>
+               <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-               <para lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+               <para spaceAbove="0pt" spaceBelow="0pt"/>
             </draw>
             <subform name="Body" layout="tb" w="174.95mm">
                <bind match="none"/>
-               <draw name="En" w="174.95mm" minH="3.3mm">
+               <draw name="En" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <text xliff:rid="3192ABBD-0A8E-45C4-8D24-54B19C0EF5B9">All purchase of goods or services over baht 10,000 per order must be on BUYER’s Purchase Order form, BUYER will neither take responsibility nor make payment for any goods/services which are delivered without BUYER’s purchase order form.</text>
+                     <text xliff:rid="C86DBABA-0977-4501-B0B0-23CA006B6ED2">All purchase of goods or services over baht 10,000 per order must be on BUYER’s Purchase Order form, BUYER will neither take responsibility nor make payment for any goods/services which are delivered without BUYER’s purchase order form.</text>
                   </value>
-                  <font typeface="DokChampa" size="7pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
-               <draw name="Th" w="174.95mm" minH="3.3mm">
+               <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <text xliff:rid="FD7A9286-DD76-4BCD-B5D5-DDDDB6BE5EAB">การสั่งซื้อสินค้าที่มีราคาเกิน 10,000 บาท ต้องมีใบสั่งซื้อจากผู้ซื้อเสมอ ผู้ซื้อจะไม่รับผิดชอบ และไม่จ่ายเงินถ้าการสั่งซื้อนั้นไม่มีใบสั่งซื้อของผู้ซื้อ</text>
+                     <text xliff:rid="DA595A51-C062-4668-B9B6-C05253C80B36">การสั่งซื้อสินค้าที่มีราคาเกิน 10,000 บาท ต้องมีใบสั่งซื้อจากผู้ซื้อเสมอ ผู้ซื้อจะไม่รับผิดชอบ และไม่จ่ายเงินถ้าการสั่งซื้อนั้นไม่มีใบสั่งซื้อของผู้ซื้อ</text>
                   </value>
-                  <font typeface="DokChampa" size="7pt" baselineShift="0pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt" textIndent="0pt" marginLeft="0pt" marginRight="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
          <subform name="Clause" layout="lr-tb" w="179.95mm">
             <bind match="none"/>
-            <draw name="No" w="5.00mm" minH="3.3mm">
+            <draw name="No" w="5.00mm" minH="3mm">
                <ui>
                   <textEdit/>
                </ui>
                <value>
-                  <text xliff:rid="D0DBA542-A725-4516-BAEA-992805678682">2.</text>
+                  <text xliff:rid="5B8B17D7-DFA4-4DBF-BB0C-4E377A812044">2.</text>
                </value>
-               <font typeface="DokChampa" size="7pt"/>
+               <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-               <para lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+               <para spaceAbove="0pt" spaceBelow="0pt"/>
             </draw>
             <subform name="Body" layout="tb" w="174.95mm">
                <bind match="none"/>
-               <draw name="En" w="174.95mm" minH="3.3mm">
+               <draw name="En" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <text xliff:rid="63994F1D-C969-43BF-8E71-3D5E298CA2C7">An order shall not be assigned of subcontracted without consent of the BUYER</text>
+                     <text xliff:rid="ACB8F012-B480-42D4-A814-756E89F0C7D4">An order shall not be assigned of subcontracted without consent of the BUYER</text>
                   </value>
-                  <font typeface="DokChampa" size="7pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
-               <draw name="Th" w="174.95mm" minH="3.3mm">
+               <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <text xliff:rid="F4C339DC-4300-49FD-BFA0-48C63F341A91">ใบสั่งซื้อนี้จะโอนหรือทำสัญญามอบช่วงให้แก่ผู้อื่นโดยมิได้รับความยินยอมเป็นหนังสือจากผู้ซื้อไม่ได้</text>
+                     <text xliff:rid="E3A166C7-6C85-4EF6-8C52-888D41699616">ใบสั่งซื้อนี้จะโอนหรือทำสัญญามอบช่วงให้แก่ผู้อื่นโดยมิได้รับความยินยอมเป็นหนังสือจากผู้ซื้อไม่ได้</text>
                   </value>
-                  <font typeface="DokChampa" size="7pt" baselineShift="0pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt" textIndent="0pt" marginLeft="0pt" marginRight="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
          <subform name="Clause" layout="lr-tb" w="179.95mm">
             <bind match="none"/>
-            <draw name="No" w="5.00mm" minH="3.3mm">
+            <draw name="No" w="5.00mm" minH="3mm">
                <ui>
                   <textEdit/>
                </ui>
                <value>
-                  <text xliff:rid="90F8693A-22C3-46F9-98B8-7A99373D6398">3.</text>
+                  <text xliff:rid="D3531243-90BF-4E4D-B964-CBF634493457">3.</text>
                </value>
-               <font typeface="DokChampa" size="7pt"/>
+               <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-               <para lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+               <para spaceAbove="0pt" spaceBelow="0pt"/>
             </draw>
             <subform name="Body" layout="tb" w="174.95mm">
                <bind match="none"/>
-               <draw name="En" w="174.95mm" minH="3.3mm">
+               <draw name="En" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <text xliff:rid="ADC93B50-9BB9-4AAE-8B23-29EF931EDED1">Goods/services must not be in excess of order and must be of the required quality and fully meet the BUYER’s specifications/drawing; otherwise they may be returned or rejected at SUPPLIER’s expense upon delivery or after receipt.</text>
+                     <text xliff:rid="FF119124-05CF-4AA9-8C5F-0CCA6A8337E2">Goods/services must not be in excess of order and must be of the required quality and fully meet the BUYER’s specifications/drawing; otherwise they may be returned or rejected at SUPPLIER’s expense upon delivery or after receipt.</text>
                   </value>
-                  <font typeface="DokChampa" size="7pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
-               <draw name="Th" w="174.95mm" minH="3.3mm">
+               <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <text xliff:rid="E2D6CF56-441C-4F6F-82B2-63948E5D7559">สินค้า/บริการ จะต้องมีปริมาณไม่เกินกว่าที่สั่ง และจะต้องมีคุณภาพตามที่ต้องการและตรงตามรายละเอียดในใบสั่งซื้อ มิฉะนั้น สินค้า/บริการดังกล่าว อาจถูกส่งคืน หรือปฏิเสธการรับทั้งขณะส่งมอบหรือหลังจากส่งมอบแล้ว โดยที่ผู้ขายจะต้องเสียค่าใช้จ่ายเอง</text>
+                     <text xliff:rid="9F129193-C087-42B0-B806-7E6C71EE6996">สินค้า/บริการ จะต้องมีปริมาณไม่เกินกว่าที่สั่ง และจะต้องมีคุณภาพตามที่ต้องการและตรงตามรายละเอียดในใบสั่งซื้อ มิฉะนั้น สินค้า/บริการดังกล่าว อาจถูกส่งคืน   หรือปฏิเสธการรับทั้งขณะส่งมอบหรือหลังจากส่งมอบแล้ว โดยที่ผู้ขายจะต้องเสียค่าใช้จ่ายเอง</text>
                   </value>
-                  <font typeface="DokChampa" size="6.7pt" baselineShift="0pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt" textIndent="0pt" marginLeft="0pt" marginRight="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
          <subform name="Clause" layout="lr-tb" w="179.95mm">
             <bind match="none"/>
-            <draw name="No" w="5.00mm" minH="3.3mm">
+            <draw name="No" w="5.00mm" minH="3mm">
                <ui>
                   <textEdit/>
                </ui>
                <value>
-                  <text xliff:rid="D2D2DDDE-6E3F-43EE-9DB9-38282AB947E0">4.</text>
+                  <text xliff:rid="8F0532EB-2309-4919-9028-3417CA1BAB68">4.</text>
                </value>
-               <font typeface="DokChampa" size="7pt"/>
+               <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-               <para lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+               <para spaceAbove="0pt" spaceBelow="0pt"/>
             </draw>
             <subform name="Body" layout="tb" w="174.95mm">
                <bind match="none"/>
-               <draw name="En" w="174.95mm" minH="3.3mm">
+               <draw name="En" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <text xliff:rid="54E2DA32-4FB0-4C5F-8C72-9E6AB530E0A4">Charges and expenses related to packing and transporting the goods to the place of delivery of the BUYER shall be borne by the SUPPLIER. Unless otherwise specified in the Purchase Order, no other extra charges are allowed without specific approval from BUYER.</text>
+                     <text xliff:rid="9D4F4AD5-F6B4-466C-A8AE-9ABC5DBF3793">Charges and expenses related to packing and transporting the goods to the place of delivery of the BUYER shall be borne by the SUPPLIER. Unless otherwise specified in the Purchase Order, no other extra charges are allowed without specific approval from BUYER.</text>
                   </value>
-                  <font typeface="DokChampa" size="7pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
-               <draw name="Th" w="174.95mm" minH="3.3mm">
+               <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <text xliff:rid="167B2721-E414-4307-9DAF-8674A75DD4B0">ค่าใช้จ่ายต่างๆ เกี่ยวกับการบรรจุหีบห่อ และขนส่งถึงสถานที่รับมอบของผู้ซื้อ ผู้ขายจะเป็นผู้ออกเองทั้งหมด เว้นแต่จะได้กำหนดเป็นอย่างอื่นในใบสั่งซื้อ ผู้ซื้อจะไม่ชำระค่าใช้จ่ายอื่นใดที่ผู้ซื้อมิได้เห็นชอบเป็นการเฉพาะเรื่อง</text>
+                     <text xliff:rid="96980496-4BCF-4F9A-8739-CA5DE62A0252">ค่าใช้จ่ายต่างๆ เกี่ยวกับการบรรจุหีบห่อ และขนส่งถึงสถานที่รับมอบของผู้ซื้อ ผู้ขายจะเป็นผู้ออกเองทั้งหมด เว้นแต่จะได้กำหนดเป็นอย่างอื่นในใบสั่งซื้อ  ผู้ซื้อจะไม่ชำระค่าใช้จ่ายอื่นใดที่ผู้ซื้อมิได้เห็นชอบเป็นการเฉพาะเรื่อง</text>
                   </value>
-                  <font typeface="DokChampa" size="6.7pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
          <subform name="Clause" layout="lr-tb" w="179.95mm">
             <bind match="none"/>
-            <draw name="No" w="5.00mm" minH="3.3mm">
+            <draw name="No" w="5.00mm" minH="3mm">
                <ui>
                   <textEdit/>
                </ui>
                <value>
-                  <text xliff:rid="45B11C5F-FCC9-429C-B2DA-266F81AD4C8A">5.</text>
+                  <text xliff:rid="B5939817-7624-4CDA-96C1-F9EF198937EE">5.</text>
                </value>
-               <font typeface="DokChampa" size="7pt"/>
+               <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-               <para lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+               <para spaceAbove="0pt" spaceBelow="0pt"/>
             </draw>
             <subform name="Body" layout="tb" w="174.95mm">
                <bind match="none"/>
-               <draw name="En" w="174.95mm" minH="3.3mm">
+               <draw name="En" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <text xliff:rid="41F6836B-87D3-4780-BB54-6486A445DCC8">Goods must be delivered in good condition and it packing is necessary it must be strong enough to prevent damage during transport. Damage to goods caused by insufficient or improper packing shall be for account of SUPPLIER.</text>
+                     <text xliff:rid="D2F301CA-5465-4F09-836D-F57CC393922E">Goods must be delivered in good condition and it packing is necessary it must be strong enough to prevent damage during transport. Damage to goods caused by insufficient or improper packing shall be for account of SUPPLIER.</text>
                   </value>
-                  <font typeface="DokChampa" size="7pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
-               <draw name="Th" w="174.95mm" minH="3.3mm">
+               <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <text xliff:rid="8A722D24-86F1-4695-B0B1-56FDC0D7FED7">สินค้าจะต้องส่งมอบในสภาพที่ดีและถ้าจำเป็นต้องบรรจุหีบห่อจะต้องเป็นหีบห่อที่แข็งแรงพอที่จะป้องกันการเสียหายระหว่างขนส่ง ผู้ขายจะต้องเป็นผู้รับผิดชอบในความเสียหายที่เกิดขึ้นแก่สินค้าเนื่องจากการบรรจุหีบห่อไม่ดีพอ</text>
+                     <text xliff:rid="DBEB35A0-A76F-4817-9924-D68728C508D0">สินค้าจะต้องส่งมอบในสภาพที่ดีและถ้าจำเป็นต้องบรรจุหีบห่อจะต้องเป็นหีบห่อที่แข็งแรงพอที่จะป้องกันการเสียหายระหว่างขนส่ง ผู้ขายจะต้องเป็นผู้รับผิดชอบในความเสียหายที่เกิดขึ้นแก่สินค้าเนื่องจากการบรรจุหีบห่อไม่ดีพอ</text>
                   </value>
-                  <font typeface="DokChampa" size="7pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
          <subform name="Clause" layout="lr-tb" w="179.95mm">
             <bind match="none"/>
-            <draw name="No" w="5.00mm" minH="3.3mm">
+            <draw name="No" w="5.00mm" minH="3mm">
                <ui>
                   <textEdit/>
                </ui>
                <value>
-                  <text xliff:rid="B085D5ED-1D8C-4A1C-805E-230AF8E00813">6.</text>
+                  <text xliff:rid="684C4E91-CC72-463B-A6C2-A19EA3AC63AA">6.</text>
                </value>
-               <font typeface="DokChampa" size="7pt"/>
+               <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-               <para lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+               <para spaceAbove="0pt" spaceBelow="0pt"/>
             </draw>
             <subform name="Body" layout="tb" w="174.95mm">
                <bind match="none"/>
-               <draw name="En" w="174.95mm" minH="3.3mm">
+               <draw name="En" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <text xliff:rid="400564C2-D34C-4E32-9671-DD0C55080E52">The property and risk in GOODS shall remain in SUPPLIER until they are deliverd in accordance with Purchase Order, provided that where progress payments are made by BUYER to SUPPLIER in respect of part of GOODS then title therein shall pass to BUYER upon such payment but risk therein shall remain in SUPPLIER until GOODS are delivered in accordance with Purchase Order.</text>
+                     <text xliff:rid="6C6788E0-3F7A-44DC-86E0-4E8C15F6A74F">The property and risk in GOODS shall remain in SUPPLIER until they are delivered in accordance with Purchase Order, provided that where progress payments are made by BUYER to SUPPLIER in respect of part of GOODS then title therein shall pass to BUYER upon such payment but risk therein shall remain in SUPPLIER until GOODS are delivered in accordance with Purchase Order.</text>
                   </value>
-                  <font typeface="DokChampa" size="7pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
-               <draw name="Th" w="174.95mm" minH="3.3mm">
+               <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <text xliff:rid="46C41443-DA84-4066-8835-692AA1514651">กรรมสิทธิ์และความเสี่ยงภัยในสินค้า จะยังอยู่กับผู้ขายจนกว่าได้มีการส่งมอบสินค้าตามวิธีการที่กำหนดในใบสั่งซื้อ ทั้งนี้ โดยมีเงื่อนไขว่า ถ้าผู้ซื้อจ่ายเงินให้ผู้ขายเป็นงวดๆ สำหรับสินค้าเป็นบางส่วน กรรมสิทธิ์ในสินค้าให้ตกเป็นของผู้ซื้อ เมื่อได้มีการจ่ายเงินนั้นแล้ว แต่ความเสี่ยงภัยในสินค้าดังกล่าว จะยังอยู่กับผู้ขาย จนกระทั่งได้มีการส่งมอบสินค้าครบถ้วนตามวิธีการที่กำหนดในใบสั่งซื้อ</text>
+                     <text xliff:rid="34CBA098-C365-4437-905B-4BD0E647016F">กรรมสิทธิ์และความเสี่ยงภัยในสินค้า จะยังอยู่กับผู้ขายจนกว่าได้มีการส่งมอบสินค้าตามวิธีการที่กำหนดในใบสั่งซื้อ ทั้งนี้ โดยมีเงื่อนไขว่า ถ้าผู้ซื้อจ่ายเงินให้ผู้ขายเป็นงวดๆ สำหรับสินค้าเป็นบางส่วน กรรมสิทธิ์ในสินค้าให้ตกเป็นของผู้ซื้อ เมื่อได้มีการจ่ายเงินนั้นแล้ว แต่ความเสี่ยงภัยในสินค้าดังกล่าว จะยังอยู่กับผู้ขาย จนกระทั่งได้มีการส่งมอบสินค้าครบถ้วน ตามวิธีการที่กำหนดในใบสั่งซื้อ</text>
                   </value>
-                  <font typeface="DokChampa" size="6.7pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
          <subform name="Clause" layout="lr-tb" w="179.95mm">
             <bind match="none"/>
-            <draw name="No" w="5.00mm" minH="3.3mm">
+            <draw name="No" w="5.00mm" minH="3mm">
                <ui>
                   <textEdit/>
                </ui>
                <value>
-                  <text xliff:rid="B7F5D00C-6A7C-4013-AA0E-8D626217FBD6">7.</text>
+                  <text xliff:rid="1F192FAB-5DE5-4CF9-B715-93CC750D1F77">7.</text>
                </value>
-               <font typeface="DokChampa" size="7pt"/>
+               <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-               <para lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+               <para spaceAbove="0pt" spaceBelow="0pt"/>
             </draw>
             <subform name="Body" layout="tb" w="174.95mm">
                <bind match="none"/>
-               <draw name="En" w="174.95mm" minH="3.3mm">
+               <draw name="En" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <text xliff:rid="6D58C75E-4D14-4AF1-B802-39BF598A7285">Invoices shall specify the order number, release numbers (if any) and line item number of Purchase Order, otherwise payment will be delayed.</text>
+                     <text xliff:rid="77427BF2-E18C-4FC2-ACCF-BDCCDED77D96">Invoices shall specify the order number, release numbers (if any) and line item number of Purchase Order, otherwise payment will be delayed.</text>
                   </value>
-                  <font typeface="DokChampa" size="7pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
-               <draw name="Th" w="174.95mm" minH="3.3mm">
+               <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <text xliff:rid="77E32E52-9502-4E8D-8813-55429CAB5DD9">ใบอินวอยซ์จะต้องระบุเลขที่ใบสั่งซื้อ เลขที่ใบเบิกย่อย (ถ้ามี) และลำดับรายการของตามใบสั่งซื้อ มิฉะนั้น จะทำให้การจ่ายเงินล่าช้า</text>
+                     <text xliff:rid="CBA93904-446C-402A-8188-678C1B1D8DD1">ใบอินวอยซ์จะต้องระบุเลขที่ใบสั่งซื้อ เลขที่ใบเบิกย่อย (ถ้ามี) และลำดับรายการของตามใบสั่งซื้อ มิฉะนั้น จะทำให้การจ่ายเงินล่าช้า</text>
                   </value>
-                  <font typeface="DokChampa" size="7pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
          <subform name="Clause" layout="lr-tb" w="179.95mm">
             <bind match="none"/>
-            <draw name="No" w="5.00mm" minH="3.3mm">
+            <draw name="No" w="5.00mm" minH="3mm">
                <ui>
                   <textEdit/>
                </ui>
                <value>
-                  <text xliff:rid="BB727470-1B39-4DC8-A3C0-C5F795C9B78E">8.</text>
+                  <text xliff:rid="A399F379-266D-4232-AA60-7FC1233A64DD">8.</text>
                </value>
-               <font typeface="DokChampa" size="7pt"/>
+               <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-               <para lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+               <para spaceAbove="0pt" spaceBelow="0pt"/>
             </draw>
             <subform name="Body" layout="tb" w="174.95mm">
                <bind match="none"/>
-               <draw name="En" w="174.95mm" minH="3.3mm">
+               <draw name="En" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <text xliff:rid="1D2091F3-E8CE-4B17-8662-1418B13BEE08">Any correction in invoices without proper certification shall not be accepted. Invoices written in pencil will not be accepted.</text>
+                     <text xliff:rid="FC67355B-9A44-4A39-B7C0-415A472B1DB6">Any correction in invoices without proper certification shall not be accepted. Invoices written in pencil will not be accepted.</text>
                   </value>
-                  <font typeface="DokChampa" size="7pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
-               <draw name="Th" w="174.95mm" minH="3.3mm">
+               <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <exData contentType="text/html" xliff:rid="9B9A9919-384B-4D3E-860E-206BC44A25AD">
-                        <body xmlns="http://www.w3.org/1999/xhtml" xmlns:xfa="http://www.xfa.org/schema/xfa-data/1.0/"><p style="font-family:DokChampa;font-size:6.5pt;text-align:justify;line-height:9.4pt;margin-top:0pt;margin-bottom:0pt">ผู้ซื้อไม่รับอินวอยซ์ที่เขียนด้วยดินสอ<span style="font-family:Arial"> </span>หรือมีรอยแก้ไขที่มิได้เซ็นรับรองอย่างถูกต้อง</p></body>
-                     </exData>
+                     <text xliff:rid="D624959E-F369-47DD-94DB-D3A4AD24F86B">ผู้ซื้อไม่รับอินวอยซ์ที่เขียนด้วยดินสอ หรือมีรอยแก้ไขที่มิได้เซ็นรับรองอย่างถูกต้อง</text>
                   </value>
-                  <font typeface="DokChampa" size="6.5pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
          <subform name="Clause" layout="lr-tb" w="179.95mm">
             <bind match="none"/>
-            <draw name="No" w="5.00mm" minH="3.3mm">
+            <draw name="No" w="5.00mm" minH="3mm">
                <ui>
                   <textEdit/>
                </ui>
                <value>
-                  <text xliff:rid="D4A3AD07-3B4C-4339-A9C0-FA9599266B54">9.</text>
+                  <text xliff:rid="B9413657-08E9-489C-8046-E712E81F9112">9.</text>
                </value>
-               <font typeface="DokChampa" size="7pt"/>
+               <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-               <para lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+               <para spaceAbove="0pt" spaceBelow="0pt"/>
             </draw>
             <subform name="Body" layout="tb" w="174.95mm">
                <bind match="none"/>
-               <draw name="En" w="174.95mm" minH="3.3mm">
+               <draw name="En" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <text xliff:rid="3BE6AAEC-3249-4271-934E-22BCC8AE8E25">Separate Invoices, original plus 2 copies or more as specified are required for each order and for each partial delivery approved by BUYER. Payment will be made 30 days after submission of invoice unless otherwise specified in the Purchase Order. In case of FOB deliveries, invoices must be accompanied by a signed Bill of Lading.</text>
+                     <text xliff:rid="0DEDD51A-5975-45C0-8723-8EAE81EC8029">Separate Invoices, original plus 2 copies or more as specified are required for each order and for each partial delivery approved by BUYER. Payment will be made 30 days after submission of invoice unless otherwise specified in the Purchase Order. In case of FOB deliveries, invoices must be accompanied by a signed Bill of Lading.</text>
                   </value>
-                  <font typeface="DokChampa" size="7pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
-               <draw name="Th" w="174.95mm" minH="3.3mm">
+               <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <text xliff:rid="570C4A41-7428-4124-ADE4-16EC81CBE587">ผู้ขายจะต้องยื่นอินวอยซ์ที่มีต้นฉบับหนึ่งใบ กับสำเนาสองใบ หรือมากกว่านั้นตามที่ผู้ซื้อต้องการ สำหรับใบสั่งแต่ละฉบับ หรือการส่งมอบบางส่วนแต่ละครั้งตามที่ตกลงกับผู้ซื้อ การชำระเงินจะกระทำใน 30 วัน หลังจากได้รับอินวอยซ์ เว้นแต่จะได้ระบุเป็นอย่างอื่นในใบสั่งซื้อ ในกรณีการส่งมอบ เอฟ โอ บี จะต้องมีใบส่งสินค้า (B/L) ที่ได้ลงนามแล้ว กำกับไปกับใบอินวอยซ์ด้วย</text>
+                     <text xliff:rid="80235A31-AC10-40F2-8815-4DA1E781CC5C">ผู้ขายจะต้องยื่นอินวอยซ์ที่มีต้นฉบับหนึ่งใบ กับสำเนาสองใบ หรือมากกว่านั้นตามที่ผู้ซื้อต้องการ สำหรับใบสั่งแต่ละฉบับ หรือการส่งมอบบางส่วนแต่ละครั้งตามที่ตกลงกับผู้ซื้อ การชำระเงินจะกระทำใน 30 วัน หลังจากได้รับอินวอยซ์ เว้นแต่จะได้ระบุเป็นอย่างอื่นในใบสั่งซื้อ ในกรณีการส่งมอบ เอฟ โอ บี จะต้องมีใบส่งสินค้า (B/L) ที่ได้ลงนามแล้ว กำกับไปกับใบอินวอยซ์ด้วย</text>
                   </value>
-                  <font typeface="DokChampa" size="6.7pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
          <subform name="Clause" layout="lr-tb" w="179.95mm">
             <bind match="none"/>
-            <draw name="No" w="5.00mm" minH="3.3mm">
+            <draw name="No" w="5.00mm" minH="3mm">
                <ui>
                   <textEdit/>
                </ui>
                <value>
-                  <text xliff:rid="7D0E1F93-CE87-44E1-B0A1-9337B30F01C7">10.</text>
+                  <text xliff:rid="0217F85B-5D3C-4444-A888-B8CDDDB842B4">10.</text>
                </value>
-               <font typeface="DokChampa" size="7pt"/>
+               <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-               <para lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+               <para spaceAbove="0pt" spaceBelow="0pt"/>
             </draw>
             <subform name="Body" layout="tb" w="174.95mm">
                <bind match="none"/>
-               <draw name="En" w="174.95mm" minH="3.3mm">
+               <draw name="En" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <text xliff:rid="F360B88C-5358-49B1-8635-97D342094C71">In Case Value Added Tax is applicable to this purchase, the SUPPLIER must provide to the BUYER/the Tax Invoice Substantially in the form as required by VAT law.</text>
+                     <text xliff:rid="CD61B11B-11E3-43F4-BB32-D82C6DCA17C4">In Case Value Added Tax is applicable to this purchase, the SUPPLIER must provide to the BUYER/the Tax Invoice Substantially in the form as required by VAT law.</text>
                   </value>
-                  <font typeface="DokChampa" size="7pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
-               <draw name="Th" w="174.95mm" minH="3.3mm">
+               <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <exData contentType="text/html" xliff:rid="DA37D310-4CD9-4D16-94A9-24C03D1100FF">
-                        <body xmlns="http://www.w3.org/1999/xhtml" xmlns:xfa="http://www.xfa.org/schema/xfa-data/1.0/"><p style="font-family:DokChampa;font-size:6.5pt;text-align:justify;line-height:9.4pt;margin-top:0pt;margin-bottom:0pt">ในกรณีที่ใบสั่งซื้อนี้<span style="font-family:Arial"> </span>ต้องเสียภาษีมูลค่าเพิ่ม<span style="font-family:Arial"> </span>ผู้ขายจะต้องออกใบกำกับภาษีตามแบบที่กฎหมายกำหนดให้แก่ผู้ซื้อ</p></body>
-                     </exData>
+                     <text xliff:rid="3AEEA861-7CD8-48B0-8343-048B223F8B98">ในกรณีที่ใบสั่งซื้อนี้ ต้องเสียภาษีมูลค่าเพิ่ม ผู้ขายจะต้องออกใบกำกับภาษีตามแบบที่กฎหมายกำหนดให้แก่ผู้ซื้อ</text>
                   </value>
-                  <font typeface="DokChampa" size="6.5pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
          <subform name="Clause" layout="lr-tb" w="179.95mm">
             <bind match="none"/>
-            <draw name="No" w="5.00mm" minH="3.3mm">
+            <draw name="No" w="5.00mm" minH="3mm">
                <ui>
                   <textEdit/>
                </ui>
                <value>
-                  <text xliff:rid="82CB54A5-3CBA-4963-AFFB-180A9D6AEDF2">11.</text>
+                  <text xliff:rid="2310ED35-67D8-4E24-95FF-2B033495B917">11.</text>
                </value>
-               <font typeface="DokChampa" size="7pt"/>
+               <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-               <para lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+               <para spaceAbove="0pt" spaceBelow="0pt"/>
             </draw>
             <subform name="Body" layout="tb" w="174.95mm">
                <bind match="none"/>
-               <draw name="En" w="174.95mm" minH="3.3mm">
+               <draw name="En" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <text xliff:rid="BB7EA7C5-D1CD-4914-A925-3FA068643B87">SUPPLIER shall notify BUYER at once if order cannot be completely executed immediately stating reasons and dates of completion. BUYER reserves the right to cancel this order wholly or partially if delivery is not effected on the date mentioned in the order, or in case the goods are purchased for export, export permit is not granted.</text>
+                     <text xliff:rid="5EBA37DC-E2D2-4058-8C5F-45BB7BDF4C37">SUPPLIER shall notify BUYER at once if order cannot be completely executed immediately stating reasons and dates of completion. BUYER reserves the right to cancel this order wholly or partially if delivery is not effected on the date mentioned in the order, or in case the goods are purchased for export, export permit is not granted.</text>
                   </value>
-                  <font typeface="DokChampa" size="7pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
-               <draw name="Th" w="174.95mm" minH="3.3mm">
+               <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <text xliff:rid="8A45AA91-0270-430B-9464-0A07CC927FD3">ผู้ขายจะต้องแจ้งให้ผู้ซื้อทราบทันที ถ้าไม่สามารถจะปฏิบัติตามใบสั่งอย่างสมบูรณ์โดยระบุเหตุผลและวันที่ที่จะปฏิบัติให้ครบถ้วนได้ ผู้ซื้อสงวนสิทธิ์ที่จะบอกเลิกใบสั่งนี้ทั้งหมดหรือบางส่วน ถ้าการส่งมอบมิได้กระทำในวันที่แจ้งไว้ในใบสั่ง หรือในกรณีที่สินค้าสั่งซื้อเพื่อส่งออก แต่ไม่ได้รับอนุญาตให้ทำการส่งออก</text>
+                     <text xliff:rid="7001CBA0-136F-41FA-9E58-D2B677F25D7B">ผู้ขายจะต้องแจ้งให้ผู้ซื้อทราบทันที ถ้าไม่สามารถจะปฎิบัติตามใบสั่งอย่างสมบูรณ์โดยระบุเหตุผลและวันที่ที่จะปฎิบัติให้ครบถ้วนได้ ผู้ซื้อสงวนสิทธิ์ที่จะบอกเลิกใบสั่งนี้ทั้งหมดหรือบางส่วน ถ้าการส่งมอบมิได้กระทำในวันที่แจ้งไว้ในใบสั่ง หรือในกรณีที่สินค้าสั่งซื้อเพื่อส่งออก แต่ไม่ได้รับอนุญาตให้ทำการส่งออก</text>
                   </value>
-                  <font typeface="DokChampa" size="7pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
          <subform name="Clause" layout="lr-tb" w="179.95mm">
             <bind match="none"/>
-            <draw name="No" w="5.00mm" minH="3.3mm">
+            <draw name="No" w="5.00mm" minH="3mm">
                <ui>
                   <textEdit/>
                </ui>
                <value>
-                  <text xliff:rid="0904A6E6-8781-432E-BB04-C226178FD267">12.</text>
+                  <text xliff:rid="3F566C36-C84D-48F9-AC58-850A194F5B42">12.</text>
                </value>
-               <font typeface="DokChampa" size="7pt"/>
+               <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-               <para lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+               <para spaceAbove="0pt" spaceBelow="0pt"/>
             </draw>
             <subform name="Body" layout="tb" w="174.95mm">
                <bind match="none"/>
-               <draw name="En" w="174.95mm" minH="3.3mm">
+               <draw name="En" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <text xliff:rid="C7234EEE-380C-4358-8469-E0674C2F5C0A">If any of the above conditions or instructions cannot be executed by the SUPPLIER the SUPPLIER must notify the BUYER at BUYER’s office immediately or before delivery is made, stating complete details or reason why the conditions and instructions cannot be complied with. If no notification is received before delivery is scheduled, it will be assumed that all the conditions and instructions mentioned on this form will be carried out by the SUPPLIER.</text>
+                     <text xliff:rid="11F9C361-6D99-40AD-9438-8F28F3CAEB0F">If any of the above conditions or instructions cannot be executed by the SUPPLIER the SUPPLIER must notify the BUYER at BUYER’s office immediately or before delivery is made, stating complete details or reason why the conditions and instructions cannot be complied with. If no notification is received before delivery is scheduled, it will be assumed that all the conditions and instructions mentioned on this form will be carried out by the SUPPLIER.</text>
                   </value>
-                  <font typeface="DokChampa" size="7pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
-               <draw name="Th" w="174.95mm" minH="3.3mm">
+               <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <text xliff:rid="75E855E6-9641-4982-9B56-211A44D0584B">ถ้าหากผู้ขายไม่สามารถปฏิบัติตามเงื่อนไขหรือคำสั่งข้อหนึ่งข้อใดดังกล่าวข้างต้น ผู้ขายจะต้องมีหนังสือแจ้งไปยังผู้ซื้อทันที หรือก่อนทำการส่งมอบโดยแจ้งรายละเอียดว่า เพราะเหตุใดจึงไม่สามารถปฏิบัติตามเงื่อนไขและคำสั่งได้ ถ้าผู้ซื้อไม่ได้รับหนังสือแจ้งก่อนทำการส่งมอบ จะเป็นที่เข้าใจว่าเงื่อนไขและคำสั่งทั้งมวลตามที่ระบุไว้ในแบบพิมพ์ จะได้รับการปฏิบัติตามโดยผู้ขาย</text>
+                     <text xliff:rid="BA398091-B8ED-4125-89A4-767D3818CC2B">ถ้าหากผู้ขายไม่สามารถปฎิบัติตามเงื่อนไขหรือคำสั่งข้อหนึ่งข้อใดดังกล่าวข้างต้น ผู้ขายจะต้องมีหนังสือแจ้งไปยังผู้ซื้อทันที หรือก่อนทำการส่งมอบโดยแจ้งรายละเอียดว่า เพราะเหตุใดจึงไม่สามารถปฏิบัติตามเงื่อนไขและคำสั่งได้ ถ้าผู้ซื้อไม่ได้รับหนังสือแจ้งก่อนทำการส่งมอบ จะเป็นที่เข้าใจว่าเงื่อนไขและคำสั่งทั้งมวลตามที่ระบุไว้ในแบบพิมพ์ จะได้รับการปฏิบัติตามโดยผู้ขาย</text>
                   </value>
-                  <font typeface="DokChampa" size="7pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
          <subform name="Clause" layout="lr-tb" w="179.95mm">
             <bind match="none"/>
-            <draw name="No" w="5.00mm" minH="3.3mm">
+            <draw name="No" w="5.00mm" minH="3mm">
                <ui>
                   <textEdit/>
                </ui>
                <value>
-                  <text xliff:rid="C4671DDD-67B9-425B-AC20-98DB38114299">13.</text>
+                  <text xliff:rid="5E9C65AA-5869-4F0F-8F98-49235BC94031">13.</text>
                </value>
-               <font typeface="DokChampa" size="7pt"/>
+               <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-               <para lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+               <para spaceAbove="0pt" spaceBelow="0pt"/>
             </draw>
             <subform name="Body" layout="tb" w="174.95mm">
                <bind match="none"/>
-               <draw name="En" w="174.95mm" minH="3.3mm">
+               <draw name="En" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <text xliff:rid="8E8DF622-09FC-4D92-90DA-C99121DF4121">All billings submitted to BUYER are to properly reflect the facts concerning the transaction including the nature of any costs incurred for the account by BUYER. SUPPLIER is not expected or authorized to take any action on BUYER’s behalf, which would violate applicable laws.</text>
+                     <text xliff:rid="899C2674-B103-442F-9068-6B28F3F94358">All billings submitted to BUYER are to properly reflect the facts concerning the transaction including the nature of any costs incurred for the account by BUYER. SUPPLIER is not expected or authorized to take any action on BUYER’s behalf, which would violate applicable laws.</text>
                   </value>
-                  <font typeface="DokChampa" size="7pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
-               <draw name="Th" w="174.95mm" minH="3.3mm">
+               <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <text xliff:rid="01A04BE3-834D-41CD-BBE5-21F305BDED9D">ใบเก็บเงินทุกใบที่ยื่นต่อผู้ซื้อ จะต้องระบุข้อเท็จจริงในเรื่องนั้นอย่างถูกต้องตามความเป็นจริง รวมตลอดถึงประเภทของค่าใช้จ่ายที่เกิดขึ้น เพื่อการลงบัญชีของผู้ซื้อ ผู้ซื้อไม่หวังให้ ผู้ขายทำหรืออนุญาตให้ผู้ขายกระทำการใดๆ ที่เป็นการฝ่าฝืนกฎหมายที่ใช้บังคับอยู่แทนผู้ซื้อ</text>
+                     <text xliff:rid="D3E6043E-400B-4230-8725-47C8576B045E">ใบเก็บเงินทุกใบที่ยื่นต่อผู้ซื้อ จะต้องระบุข้อเท็จจริงในเรื่องนั้นอย่างถูกต้องตามความเป็นจริง รวมตลอดถึงประเภทของค่าใช้จ่ายที่เกิดขึ้น เพื่อการลงบัญชีของผู้ซื้อ  ผู้ซื้อไม่หวังให้ผู้ขายทำหรืออนุญาตให้ผู้ขายกระทำการใดๆ ที่เป็นการฝ่าฝืนกฎหมายที่ใช้บังคับอยู่แทนผู้ซื้อ</text>
                   </value>
-                  <font typeface="DokChampa" size="6.8pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
          <subform name="Clause" layout="lr-tb" w="179.95mm">
             <bind match="none"/>
-            <draw name="No" w="5.00mm" minH="3.3mm">
+            <draw name="No" w="5.00mm" minH="3mm">
                <ui>
                   <textEdit/>
                </ui>
                <value>
-                  <text xliff:rid="FF746F4B-1D3D-4761-804A-08690F843BBC">14.</text>
+                  <text xliff:rid="913AF55E-1FC8-4B07-A01D-B0D723A573DC">14.</text>
                </value>
-               <font typeface="DokChampa" size="7pt"/>
+               <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-               <para lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+               <para spaceAbove="0pt" spaceBelow="0pt"/>
             </draw>
             <subform name="Body" layout="tb" w="174.95mm">
                <bind match="none"/>
-               <draw name="En" w="174.95mm" minH="3.3mm">
+               <draw name="En" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <text xliff:rid="0395FA6F-48E7-43A7-9B3D-9AAFE011A881">SUPPLIER shall exercise reasonable care and diligence to prevent any actions or conditions, which could result in a conflict with BUYER’s best interest. SUPPLIER efforts shall include but not be limited to establishing precautions to prevent BUYER employees, families or agents from receiving substantial gifts, entertainment, payments, loans or other considerations for the purpose of influencing individuals to act contrary to BUYER’s best interests arising form this Purchase Order or agreement.</text>
+                     <text xliff:rid="B0A3030C-998E-4041-A3F6-B2E9F178FE00">SUPPLIER shall exercise reasonable care and diligence to prevent any actions or conditions, which could result in a conflict with BUYER’s best interest. SUPPLIER efforts shall include but not be limited to establishing precautions to prevent BUYER employees, families or agents from receiving substantial gifts, entertainment, payments, loans or other considerations for the purpose of influencing individuals to act contrary to BUYER’s best interests arising form this Purchase Order or agreement.</text>
                   </value>
-                  <font typeface="DokChampa" size="7pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
-               <draw name="Th" w="174.95mm" minH="3.3mm">
+               <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <exData contentType="text/html" xliff:rid="5DBC9357-FFA8-463F-A27B-E949B082F983">
-                        <body xmlns="http://www.w3.org/1999/xhtml" xmlns:xfa="http://www.xfa.org/schema/xfa-data/1.0/"><p style="font-family:DokChampa;font-size:6.5pt;text-align:justify;line-height:9.4pt;margin-top:0pt;margin-bottom:0pt">ผู้ขายจะต้องระมัดระวังไม่กระทำสิ่งหนึ่งสิ่งใดที่จะขัดต่อผลประโยชน์ของผู้ซื้อที่พึงจะได้<span style="font-family:Arial"> </span>ผู้ขายจะต้องยึดเป็นหลักปฏิบัติในการไม่มอบ<span style="font-family:Arial"> </span>ของขวัญ<span style="font-family:Arial"> </span>ค่ารับรอง<span style="font-family:Arial"> </span>เงิน<span style="font-family:Arial"> </span>เงินกู้<span style="font-family:Arial"> </span>และสิ่งอื่นๆ<span style="font-family:Arial"> </span>แก่พนักงาน<span style="font-family:Arial"> </span>เครือญาติ<span style="font-family:Arial"> </span>หรือตัวแทนพนักงาน<span style="font-family:Arial"> </span>ของผู้ซื้ออันจะก่อให้บุคคลนั้นกระทำการใดๆ<span style="font-family:Arial"> </span>อันเป็นการขัดกับผลประโยชน์ของผู้ซื้อ</p></body>
-                     </exData>
+                     <text xliff:rid="6709D856-E9AE-4B29-98D0-30AED530A2D2">ผู้ขายจะต้องระมัดระวังไม่กระทำสิ่งหนึ่งสิ่งใดที่จะขัดต่อผลประโยชน์ของผู้ซื้อที่พึงจะได้ ผู้ขายจะต้องยึดเป็นหลักปฏิบัติในการไม่มอบ ของขวัญ ค่ารับรอง เงิน เงินกู้ และสิ่งอื่นๆ แก่พนักงาน เครือญาติ หรือตัวแทนพนักงาน ของผู้ซื้ออันจะก่อให้บุคคลนั้นกระทำการใดๆ อันเป็นการขัดกับผลประโยชน์ของผู้ซื้อ</text>
                   </value>
-                  <font typeface="DokChampa" size="6.5pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
          <subform name="Clause" layout="lr-tb" w="179.95mm">
             <bind match="none"/>
-            <draw name="No" w="5.00mm" minH="3.3mm">
+            <draw name="No" w="5.00mm" minH="3mm">
                <ui>
                   <textEdit/>
                </ui>
                <value>
-                  <text xliff:rid="984A5483-38CC-4945-8B60-B9DBF857BD0E">15.</text>
+                  <text xliff:rid="59CF28E6-61EF-4017-8D57-5437D9AD3E5D">15.</text>
                </value>
-               <font typeface="DokChampa" size="7pt"/>
+               <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-               <para lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+               <para spaceAbove="0pt" spaceBelow="0pt"/>
             </draw>
             <subform name="Body" layout="tb" w="174.95mm">
                <bind match="none"/>
-               <draw name="En" w="174.95mm" minH="3.3mm">
+               <draw name="En" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <text xliff:rid="B0854115-E0AA-481C-B574-A4D8F2431CBD">BUYER’s method of payment is by crossed checks showing Supplier as Payee. In case of importation, payment shall be made by T/T unless otherwise agreed upon.</text>
+                     <text xliff:rid="10F60029-CAF9-470F-9D51-E36D6109F7C0">BUYER’s method of payment is by crossed checks showing Supplier as Payee. In case of importation, payment shall be made by T/T unless otherwise agreed upon.</text>
                   </value>
-                  <font typeface="DokChampa" size="7pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
-               <draw name="Th" w="174.95mm" minH="3.3mm">
+               <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <exData contentType="text/html" xliff:rid="A80267CE-DB6E-4BE0-B4A4-DC5CD2700DF3">
-                        <body xmlns="http://www.w3.org/1999/xhtml" xmlns:xfa="http://www.xfa.org/schema/xfa-data/1.0/"><p style="font-family:DokChampa;font-size:6.5pt;text-align:justify;line-height:9.4pt;margin-top:0pt;margin-bottom:0pt">การชำระเงินค่าสินค้า<span style="font-family:Arial"> </span>จะชำระเป็นเช็คขีดคร่อมจ่ายในนามของผู้ขาย<span style="font-family:Arial"> </span>ในกรณีของการนำเข้าจากต่างประเทศ<span style="font-family:Arial"> </span>ผู้ซื้อจะชำระด้วยวิธี<span style="font-family:Arial"> </span>T/T<span style="font-family:Arial"> </span>หากมิได้ระบุเป็นอย่างอื่น</p></body>
-                     </exData>
+                     <text xliff:rid="CCB36097-3D33-4E54-A65F-3C30E89C62C1">การชำระเงินค่าสินค้า จะชำระเป็นเช็คขีดคร่อมจ่ายในนามของผู้ขาย ในกรณีของการนำเข้าจากต่างประเทศ ผู้ซื้อจะชำระด้วยวิธี T/T หากมิได้ระบุเป็นอย่างอื่น</text>
                   </value>
-                  <font typeface="DokChampa" size="6.5pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
          <subform name="Clause" layout="lr-tb" w="179.95mm">
             <bind match="none"/>
-            <draw name="No" w="5.00mm" minH="3.3mm">
+            <draw name="No" w="5.00mm" minH="3mm">
                <ui>
                   <textEdit/>
                </ui>
                <value>
-                  <text xliff:rid="15F2B5CC-3EA1-4B12-A928-FDEEE2F75DF6">16.</text>
+                  <text xliff:rid="12C377BA-FA85-4DE8-B8B1-FEF0B7279B2C">16.</text>
                </value>
-               <font typeface="DokChampa" size="7pt"/>
+               <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-               <para lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+               <para spaceAbove="0pt" spaceBelow="0pt"/>
             </draw>
             <subform name="Body" layout="tb" w="174.95mm">
                <bind match="none"/>
-               <draw name="En" w="174.95mm" minH="3.3mm">
+               <draw name="En" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <text xliff:rid="F9F61DE1-683B-4066-937E-66D01090BBAF">Without specific written consent SUPPLIER agrees NOT to use BUYER’s trademarks or BUYER’s names information about BUYER’s use of the products or facilities in any advertisements, brochures, publicity releases, newsletters, other materials, or oral statements.</text>
+                     <text xliff:rid="2C572B2E-4F70-438F-8BA2-61F899CE6BAB">Without specific written consent SUPPLIER agrees NOT to use BUYER’s trademarks or BUYER’s names information about BUYER’s use of the products or facilities in any advertisements, brochures, publicity releases, newsletters, other materials, or oral statements.</text>
                   </value>
-                  <font typeface="DokChampa" size="7pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
-               <draw name="Th" w="174.95mm" minH="3.3mm">
+               <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <exData contentType="text/html" xliff:rid="6DD5FAA2-E943-4D21-B7FB-92EBCD4EFD42">
-                        <body xmlns="http://www.w3.org/1999/xhtml" xmlns:xfa="http://www.xfa.org/schema/xfa-data/1.0/"><p style="text-decoration:none;letter-spacing:0in">นอกเสียจากจะได้รับความยินยอมเป็นลายลักษณ์อักษรโดยชัดแจ้ง ผู้ขายตกลง ว่าจะไม่นำเอาเครื่องหมายการค้าหรือชื่อของบริษัทของผู้ซื้อ หรือข้อมูลเกี่ยวกับการใช้ผลิตภัณฑ์<span style="xfa-spacerun:yes">     </span><span style="font-size:6.6pt">หรือบริการโดยผู้ซื้อ หรือรูปภาพของเครื่องอุปกรณ์ บุคคล ผลิตภัณฑ์ หรือสถานที่ของผู้ซื้อไปใช้ในการโฆษณา แผ่นใบปลิว การแถลงข่าว จดหมายข่าว หรือสิ่งอื่นใด หรือในการ แถลงด้วยวาจา</span></p></body>
-                     </exData>
+                     <text xliff:rid="5E11814B-8F92-4152-B87C-77F8BB7B9267">นอกเสียจากจะได้รับความยินยอมเป็นลายลักษณ์อักษรโดยชัดแจ้ง ผู้ขายตกลง ว่าจะไม่นำเอาเครื่องหมายการค้าหรือชื่อของบริษัทของผู้ซื้อ หรือข้อมูลเกี่ยวกับการใช้ผลิตภัณฑ์หรือบริการโดยผู้ซื้อ หรือรูปภาพของเครื่องอุปกรณ์ บุคคล ผลิตภัณฑ์ หรือสถานที่ของผู้ซื้อไปใช้ในการโฆษณา แผ่นใบปลิว การแถลงข่าว จดหมายข่าว หรือสิ่งอื่นใด หรือในการแถลงด้วยวาจา</text>
                   </value>
-                  <font typeface="DokChampa" size="6.7pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
          <subform name="Clause" layout="lr-tb" w="179.95mm">
             <bind match="none"/>
-            <draw name="No" w="5.00mm" minH="3.3mm">
+            <draw name="No" w="5.00mm" minH="3mm">
                <ui>
                   <textEdit/>
                </ui>
                <value>
-                  <text xliff:rid="75608460-C472-41CC-9C8E-AFDBF8E57DD7">17.</text>
+                  <text xliff:rid="393D626A-9C0B-4076-9217-5685926032C3">17.</text>
                </value>
-               <font typeface="DokChampa" size="7pt"/>
+               <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-               <para lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+               <para spaceAbove="0pt" spaceBelow="0pt"/>
             </draw>
             <subform name="Body" layout="tb" w="174.95mm">
                <bind match="none"/>
-               <draw name="En" w="174.95mm" minH="3.3mm">
+               <draw name="En" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <text xliff:rid="6C1C97F6-EDE6-4FCA-A476-AE4BBDF6549C">SUPPLIER/CONTRACTOR shall permit and cause its subcontractors to permit, at reasonable time during the performance of services and for two(2) years thereafter, authorize BUYER’S representative to review SUPPLIER’S/CONTRACTOR’S and subcontractors’ accounting and cost control systems, and inspect books, records, accounts and other documents, and to make copies thereof, as necessary to audit and verify the completeness and accuracy of costs of GOODS/SERVICES contained in SUPPLIER’S/CONTRACTOR’S invoices. If an audit indicates errors in SUPPLIER’S/CONTRACTOR’S invoices,    SUPPLIER/CONTRACTOR shall make appropriate invoice adjustments or promptly refund BUYER the overpayments.</text>
+                     <text xliff:rid="1B0C7029-37F6-4617-8116-213E425A1FB9">SUPPLIER/CONTRACTOR shall permit and cause its subcontractors to permit, at reasonable time during the performance of services and for two(2) years thereafter, authorize BUYER’S representative to review SUPPLIER’S/CONTRACTOR’S and subcontractors’ accounting and cost control systems, and inspect books, records, accounts and other documents, and to make copies thereof, as necessary to audit and verify the completeness and accuracy of costs of GOODS/SERVICES contained in SUPPLIER’S/CONTRACTOR’S invoices.  If an audit indicates errors in SUPPLIER’S/CONTRACTOR’S invoices, SUPPLIER/CONTRACTOR shall make appropriate invoice adjustments or promptly refund BUYER the overpayments.</text>
                   </value>
-                  <font typeface="DokChampa" size="7pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
-               <draw name="Th" w="174.95mm" minH="3.3mm">
+               <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
                      <textEdit/>
                   </ui>
                   <value>
-                     <text xliff:rid="6C8C3DE1-E4ED-4546-8E21-5D4F07905651">ในระหว่างการให้บริการและหลังจากงานแล้วเสร็จสมบูรณ์อีก 2 (สอง) ปี ผู้ขาย/ผู้รับเหมารวมทั้งผู้รับเหมาช่วงของผู้ขาย/ผู้รับเหมา จะยินดีเก็บหลักฐานและอนุญาตให้ตัวแทนผู้            ได้รับมอบหมายของผู้ซื้อ/ผู้ว่าจ้าง  เข้าตรวจดูหลักฐาน บันทึก เอกสารทางบัญชีของผู้รับจ้าง ซึ่งเกี่ยวข้องกับความถูกต้องของราคาและการเรียกเก็บค่าใช้จ่ายต่าง ๆ ได้ตามสมควร ทั้งนี้ผู้ว่าจ้างมีสิทธิถ่ายภาพ/คัดลอกเอกสารใด ๆ ดังกล่าว หากผู้ว่าจ้างพบหลักฐานความผิดพลาดเกี่ยวกับการชำระเงิน และ/หรือค่าบริการ ผู้รับจ้างยินดีแก้ไขและชำระเงินคืนให้แก่ผู้ว่าจ้างทันที</text>
+                     <text xliff:rid="32072D6A-B3AA-4890-96A0-CCC1C0EA59C5">ในระหว่างการให้บริการและหลังจากงานแล้วเสร็จสมบูรณ์อีก 2 (สอง) ปี ผู้ขาย/ผู้รับเหมารวมทั้งผู้รับเหมาช่วงของผู้ขาย/ผู้รับเหมา จะยินดีเก็บหลักฐานและอนุญาตให้ตัวแทนผู้ได้รับมอบหมายของผู้ซื้อ/ผู้ว่าจ้าง เข้าตรวจดูหลักฐาน บันทึก เอกสารทางบัญชีของผู้รับจ้าง ซึ่งเกี่ยวข้องกับความถูกต้องของราคาและการเรียกเก็บค่าใช้จ่ายต่าง ๆ ได้ตามสมควร ทั้งนี้ผู้ว่าจ้างมีสิทธิถ่ายภาพ/คัดลอกเอกสารใด ๆ ดังกล่าว หากผู้ว่าจ้างพบหลักฐานความผิดพลาดเกี่ยวกับการชำระเงิน และ/หรือค่าบริการ ผู้รับจ้างยินดีแก้ไขและชำระเงินคืนให้แก่ผู้ว่าจ้างทันที</text>
                   </value>
-                  <font typeface="DokChampa" size="6.7pt" baselineShift="0pt"/>
+                  <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" lineHeight="9.4pt" spaceAbove="0pt" spaceBelow="0pt" textIndent="0pt" marginLeft="0pt" marginRight="0pt"/>
+                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
