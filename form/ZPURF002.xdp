@@ -135,7 +135,7 @@ for (var i = 0; i &lt; aNames.length; i++) {
                </caption>
                <calculate override="error"/>
                <event name="event__layout_ready" activity="ready" ref="$layout">
-                  <script contentType="application/x-javascript">this.rawValue = (xfa.layout.pageCount() - 1);
+                  <script contentType="application/x-javascript">this.rawValue = xfa.layout.pageCount();
 </script>
                </event>
                <?templateDesigner floatingFieldPlaceholder ##?>
@@ -1847,7 +1847,7 @@ Amount</text>
                <bind match="dataRef" ref="$.PurchaseOrderHeader.TotalAmount"/>
                <event activity="ready" ref="$layout" name="event__layout_ready">
                   <script contentType="application/x-javascript">var cur = xfa.layout.page(this);
-var total = (xfa.layout.pageCount() - 1);
+var total = xfa.layout.absPage(xfa.resolveNode("xfa.form.Form.Terms"));
 this.presence = (cur === total) ? "visible" : "invisible"
 
 </script>
@@ -1880,7 +1880,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                <bind match="dataRef" ref="$.PurchaseOrderHeader.DiscountAmount"/>
                <event activity="ready" ref="$layout" name="event__layout_ready">
                   <script contentType="application/x-javascript">var cur = xfa.layout.page(this);
-var total = (xfa.layout.pageCount() - 1);
+var total = xfa.layout.absPage(xfa.resolveNode("xfa.form.Form.Terms"));
 this.presence = (cur === total) ? "visible" : "invisible"
 
 </script>
@@ -1913,7 +1913,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                <bind match="dataRef" ref="$.PurchaseOrderHeader.AmountBeforeTax"/>
                <event activity="ready" ref="$layout" name="event__layout_ready">
                   <script contentType="application/x-javascript">var cur = xfa.layout.page(this);
-var total = (xfa.layout.pageCount() - 1);
+var total = xfa.layout.absPage(xfa.resolveNode("xfa.form.Form.Terms"));
 this.presence = (cur === total) ? "visible" : "invisible"
 
 </script>
@@ -1946,7 +1946,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                <bind match="dataRef" ref="$.PurchaseOrderHeader.TaxAmount"/>
                <event activity="ready" ref="$layout" name="event__layout_ready">
                   <script contentType="application/x-javascript">var cur = xfa.layout.page(this);
-var total = (xfa.layout.pageCount() - 1);
+var total = xfa.layout.absPage(xfa.resolveNode("xfa.form.Form.Terms"));
 this.presence = (cur === total) ? "visible" : "invisible"
 
 </script>
@@ -1982,7 +1982,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                <bind match="dataRef" ref="$.PurchaseOrderHeader.NetAmount"/>
                <event activity="ready" ref="$layout" name="event__layout_ready">
                   <script contentType="application/x-javascript">var cur = xfa.layout.page(this);
-var total = (xfa.layout.pageCount() - 1);
+var total = xfa.layout.absPage(xfa.resolveNode("xfa.form.Form.Terms"));
 this.presence = (cur === total) ? "visible" : "invisible"
 
 </script>
@@ -2190,7 +2190,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   <para spaceAbove="0pt" vAlign="middle"/>
                   <event activity="ready" ref="$layout" name="event__layout_ready">
                      <script contentType="application/x-javascript">var cur = xfa.layout.page(this);
-var total = (xfa.layout.pageCount() - 1);
+var total = xfa.layout.absPage(xfa.resolveNode("xfa.form.Form.Terms"));
 this.presence = (cur === total) ? "visible" : "invisible"
 
 </script>
@@ -2535,7 +2535,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                <para spaceAbove="0pt" vAlign="bottom"/>
                <event activity="ready" ref="$layout" name="event__layout_ready">
                   <script contentType="application/x-javascript">var cur = xfa.layout.page(this);
-var total = (xfa.layout.pageCount() - 1);
+var total = xfa.layout.absPage(xfa.resolveNode("xfa.form.Form.Terms"));
 this.presence = (cur === total) ? "visible" : "invisible"
 
 </script>
@@ -2599,7 +2599,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                <bind match="dataRef" ref="$.PurchaseOrderHeader.TotalAmount"/>
                <event activity="ready" ref="$layout" name="event__layout_ready">
                   <script contentType="application/x-javascript">var cur = xfa.layout.page(this);
-var total = (xfa.layout.pageCount() - 1);
+var total = xfa.layout.absPage(xfa.resolveNode("xfa.form.Form.Terms"));
 this.presence = (cur === total) ? "visible" : "invisible"
 
 </script>
@@ -2635,7 +2635,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                <bind match="dataRef" ref="$.PurchaseOrderHeader.DiscountAmount"/>
                <event activity="ready" ref="$layout" name="event__layout_ready">
                   <script contentType="application/x-javascript">var cur = xfa.layout.page(this);
-var total = (xfa.layout.pageCount() - 1);
+var total = xfa.layout.absPage(xfa.resolveNode("xfa.form.Form.Terms"));
 this.presence = (cur === total) ? "visible" : "invisible"
 
 </script>
@@ -2671,7 +2671,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                <bind match="dataRef" ref="$.PurchaseOrderHeader.AmountBeforeTax"/>
                <event activity="ready" ref="$layout" name="event__layout_ready">
                   <script contentType="application/x-javascript">var cur = xfa.layout.page(this);
-var total = (xfa.layout.pageCount() - 1);
+var total = xfa.layout.absPage(xfa.resolveNode("xfa.form.Form.Terms"));
 this.presence = (cur === total) ? "visible" : "invisible"
 
 </script>
@@ -2707,7 +2707,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                <bind match="dataRef" ref="$.PurchaseOrderHeader.TaxAmount"/>
                <event activity="ready" ref="$layout" name="event__layout_ready">
                   <script contentType="application/x-javascript">var cur = xfa.layout.page(this);
-var total = (xfa.layout.pageCount() - 1);
+var total = xfa.layout.absPage(xfa.resolveNode("xfa.form.Form.Terms"));
 this.presence = (cur === total) ? "visible" : "invisible"
 
 </script>
@@ -2746,7 +2746,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                <bind match="dataRef" ref="$.PurchaseOrderHeader.NetAmount"/>
                <event activity="ready" ref="$layout" name="event__layout_ready">
                   <script contentType="application/x-javascript">var cur = xfa.layout.page(this);
-var total = (xfa.layout.pageCount() - 1);
+var total = xfa.layout.absPage(xfa.resolveNode("xfa.form.Form.Terms"));
 this.presence = (cur === total) ? "visible" : "invisible"
 
 </script>
@@ -3120,7 +3120,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
@@ -3131,7 +3131,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
@@ -3159,7 +3159,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
@@ -3170,7 +3170,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
@@ -3198,7 +3198,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
@@ -3209,7 +3209,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
@@ -3237,7 +3237,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
@@ -3248,7 +3248,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
@@ -3276,7 +3276,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
@@ -3287,7 +3287,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
@@ -3315,7 +3315,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
@@ -3326,7 +3326,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
@@ -3354,7 +3354,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
@@ -3365,7 +3365,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
@@ -3393,7 +3393,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
@@ -3404,7 +3404,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
@@ -3432,7 +3432,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
@@ -3443,7 +3443,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
@@ -3471,7 +3471,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
@@ -3482,7 +3482,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
@@ -3510,7 +3510,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
@@ -3521,7 +3521,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
@@ -3549,7 +3549,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
@@ -3560,7 +3560,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
@@ -3588,7 +3588,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
@@ -3599,7 +3599,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
@@ -3627,7 +3627,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
@@ -3638,7 +3638,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
@@ -3666,7 +3666,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
@@ -3677,7 +3677,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
@@ -3705,7 +3705,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
@@ -3716,7 +3716,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
@@ -3744,7 +3744,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <draw name="Th" w="174.95mm" minH="3mm">
                   <ui>
@@ -3755,7 +3755,7 @@ this.presence = (cur === total) ? "visible" : "invisible"
                   </value>
                   <font typeface="BrowalliaUPC" size="8.5pt" weight="bold"/>
                   <margin topInset="0mm" bottomInset="0mm" leftInset="0mm" rightInset="0mm"/>
-                  <para hAlign="justify" spaceAbove="0pt" spaceBelow="0pt"/>
+                  <para hAlign="left" spaceAbove="0pt" spaceBelow="0pt"/>
                </draw>
                <?templateDesigner expand 1?></subform>
             <?templateDesigner expand 1?></subform>
